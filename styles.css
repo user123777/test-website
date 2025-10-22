@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: fantasy;
+}
+
+/* Navbar Styling */
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 200rem;
+  align-items: center;
+  background-color: black;
+  padding: 1rem 2rem;
+  color: #ffffff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: space-evenly;
+  flex: 1; /* Allow it to take up remaining space */
+  padding-left: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #7d7d7d;
+}
+.slider {
+  position: relative;
+  width: 700px;
+  height: 350px;
+  margin: auto;
+  overflow: hidden;
+}
+.slider img {
+  width: 100%;
+  max-width: 100%;
+  display: none;
+}
+
+img.displaySlide {
+  display: block;
+  animation-name: none;
+  animation-duration: 1.5s;
+}
+.slider button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  padding: 10px 15px;
+  background-color: hsla(0, 0%, 0%, 0.5);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.prev {
+  left: 0;
+}
+.next {
+  right: 0;
+}
+@keyframes fade {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* Blue Box: Smaller */
+/*#stream {
+  background-color: rgb(184, 255, 255);
+  height: 300px;
+  padding: 10px;
+  color: black;
+  font-weight: bold;
+}
+*/
+.marquee-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgb(168, 168, 168);
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  padding: 5px 0;
+}
+.headform {
+  padding: 20px;
+  display: flex;
+  justify-content: flex-start;
+}
+.fillform {
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  height: 100vh; /* Full viewport height */
+  margin: 0;
+  border-style: none;
+  background-color: #c6c6c6;
+
+  border-style: none;
+  padding: 20px;
+  width: fit-content;
+  margin: 0 auto; /* Center horizontally */
+  background-color: rgb(203, 203, 203);
+  border-radius: 10px; /* Optional: rounded corners */
+}
+.carimage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.cars {
+  max-width: 400px;
+  height: 400px;
+  width: 400px;
+  border-radius: 20px;
+  padding: 10px;
+  border-style: none;
+}
+.stream {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+}
+.imagesdown {
+  text-decoration: none;
+}
+.handout {
+  text-decoration: none;
+}
+.textinput {
+  width: 250px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.textinput:hover {
+  border-color: #888;
+}
+.textinput:hover:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  outline: none;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resort</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="slider">
+      <div class="slides">
+        <img class="slide" src="photos/car1.jpg" alt="Image #1" />
+        <img class="slide" src="photos/car2.jpg" alt="Image #2" />
+        <img class="slide" src="photos/car3.jpg" alt="Image #3" />
+      </div>
+
+      <button class="prev" onclick="prevSlide()">&#10094</button>
+      <button class="next" onclick="nextSlide()">&#10095</button>
+      
+    </div>
+
+    <div class="stream"><iframe width="560" height="315" src="https://www.youtube.com/embed/axt_G4icGHg?si=xsEClmfUG2Tm0hWL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><
+    
+    <div class="marquee-bar">
+      <marquee behavior="scroll" direction="left"
+        >Click here for offers</marquee
+      >
+    </div>
+
+      <script src="index.js"></script>
+  </body>
+</html>
